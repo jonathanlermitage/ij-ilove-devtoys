@@ -1,5 +1,8 @@
 # I Love DevToys Change Log
 
+## 1.15.1 (2026/12/10)
+* dependencies upgrade.
+
 ## 1.15.0 (2026/10/28)
 * remember the last selected tool when opening the DevToys tool window. This information is saved at the project's level. You can disable this behavior by adding `devtoys.prevToolSelection.enable=false` in `Help` | `Edit Custom Properties...`.
 
